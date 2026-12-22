@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sofía Santis Silva — Estudiante de Ingeniería de Sistemas e Informática</title>
+  <meta name="description" content="Portafolio de Sofía Santis Silva: proyectos de IA, datos abiertos, sistemas distribuidos, automatización y ciberseguridad.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="barra">
+    <a class="marca" href="#inicio">SS</a>
+    <button type="button" class="menu-boton" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" aria-label="Secciones"><ul><li><a href="#proyectos">Proyectos</a></li><li><a href="#experiencia">Experiencia</a></li><li><a href="#logros">Logros</a></li><li><a href="#liderazgo">Liderazgo</a></li><li><a href="#formacion">Formación</a></li><li><a href="#certificaciones">Certificaciones</a></li><li><a href="#habilidades">Habilidades</a></li><li><a href="#contacto">Contacto</a></li></ul></nav>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="hero">
+      <p class="eyebrow">Bucaramanga · Colombia</p>
+      <h1>Sofía Santis Silva</h1>
+      <p class="titulo">Estudiante de Ingeniería de Sistemas e Informática</p>
+      <p class="intro">Estudio Ingeniería de Sistemas e Informática en la UPB Bucaramanga, con ciclo de integración en Seguridad Informática. Construyo automatizaciones, sistemas con agentes de IA y plataformas distribuidas, y lidero la línea de ciberseguridad del semillero SIINFO.</p>
+      <p class="acciones"><a href="https://www.linkedin.com/in/sofia-santis-silva/" class="boton primario" target="_blank" rel="noopener">LinkedIn</a> <a href="https://github.com/esedesofiaaa" class="boton" target="_blank" rel="noopener">GitHub</a> <a class="boton" href="assets/cv.sofia.github.io.pdf" download>Descargar CV</a></p>
+    </section>
+
+    <section id="proyectos">
+      <h2><span>01</span> Proyectos</h2>
+      <p class="seccion-intro">Proyectos académicos, de concursos y de investigación en los que he trabajado, casi siempre en equipo. En cada uno cuento qué hice yo.</p>
+      <div class="filtros" role="group" aria-label="Filtrar proyectos"><button type="button" class="filtro activo" data-filtro="todos">Todos</button><button type="button" class="filtro" data-filtro="ia">IA y agentes</button><button type="button" class="filtro" data-filtro="datos">Datos</button><button type="button" class="filtro" data-filtro="web">Plataformas web</button><button type="button" class="filtro" data-filtro="infra">Distribuidos e infraestructura</button><button type="button" class="filtro" data-filtro="seguridad">Ciberseguridad</button><button type="button" class="filtro" data-filtro="movil">Móvil</button><button type="button" class="filtro" data-filtro="escritorio">Escritorio</button><button type="button" class="filtro" data-filtro="herramientas">Herramientas</button></div>
+      <div class="rejilla">
+      <article class="proyecto destacado" data-categorias="ia datos">
+        
+        <p class="meta">2026 · Hackathon · Voxel51 y Campuslands</p>
+        <h3>Apollo · Visual Triage</h3>
+        <p class="subtitulo">Agente de visión que detecta congestión en videos de tráfico</p>
+        <p class="resultado">1.er lugar · reto Voxel51 – FiftyOne</p>
+        <p>Agente que busca señales tempranas de congestión en video de tráfico. Su plugin de FiftyOne encuentra escenas parecidas, estima el estado por consenso de vecinos, prioriza los casos críticos y escala los dudosos a revisión humana. El enfoque sirve también para inspección industrial, retail y vigilancia.</p>
+        
+        <details><summary>Qué hice</summary><ul class="puntos"><li>Construí los módulos de ingesta de video y de detección con YOLO.</li><li>Implementé el re-ranking de escenas por similitud CLIP y densidad.</li><li>Desarrollé plugins zero-shot para FiftyOne y redacté los informes del MVP.</li></ul></details>
+        <ul class="etiquetas"><li>Python</li><li>FiftyOne</li><li>YOLO</li><li>CLIP</li><li>Moondream</li><li>PyTorch</li></ul>
+        <p class="enlaces nota">Código privado</p>
+      </article>
+      <article class="proyecto destacado" data-categorias="ia datos web">
+        
+        <p class="meta">2026 · Concurso Datos al Ecosistema 2026 · MinTIC · nivel avanzado</p>
+        <h3>Veeduría-IA</h3>
+        <p class="subtitulo">Auditor de IA para los datos abiertos de Colombia</p>
+        
+        <p>Veeduría ciudadana con IA: cualquier persona pregunta en lenguaje natural sobre contratación pública, presupuesto o gestión del Estado y recibe una cifra con su fuente en datos.gov.co. Las cifras se calculan con SQL sobre la base y el modelo de lenguaje solo las explica. Empezó como el Auditor Inteligente para el concurso de MinTIC (siete servicios, uno por agente) y evolucionó a una plataforma unificada con 157 bases de datos públicas.</p>
+        
+        <details><summary>Qué hice</summary><ul class="puntos"><li>Construí la ingesta masiva desde la API Socrata de datos.gov.co: caché, reintentos con backoff, vectorización del catálogo y carga a pgvector con búsqueda semántica.</li><li>Desarrollé el Agente Analista SQL con doble protección: validación del SQL y rol de base de datos de solo lectura, con pruebas automatizadas.</li><li>Implementé el inicio de sesión (bcrypt y JWT) y endurecí la seguridad: cookies HttpOnly, CSP, límite de peticiones y permisos mínimos en la base.</li><li>Agregué protección de datos personales: las cédulas se ocultan en columnas, textos y respuestas.</li><li>Mejoré la calidad de las respuestas y armé un evaluador con conjuntos de preguntas de prueba; integré las ramas de validación y el despliegue final.</li></ul></details>
+        <ul class="etiquetas"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>pgvector</li><li>React</li><li>Docker</li><li>GitHub Actions</li><li>Multiagente</li></ul>
+        <p class="enlaces nota">Código privado</p>
+      </article>
+      <article class="proyecto destacado" data-categorias="infra web">
+        
+        <p class="meta">2026 · Sistemas Distribuidos · UPB</p>
+        <h3>UPB-Científica</h3>
+        <p class="subtitulo">Plataforma distribuida de archivos y cómputo científico</p>
+        
+        <p>Plataforma con archivos personales sincronizados y permisos estilo Unix, portal web, clientes de escritorio y Android, servicios de fotos y streaming, y ejecución de trabajos HPC. Corre sobre servidores virtuales de la universidad, con contratos versionados entre servicios (gRPC, SOAP, OpenAPI).</p>
+        <p class="rol">Responsable del servicio File-sync</p>
+        <details><summary>Qué hice</summary><ul class="puntos"><li>Desarrollé File-sync en Go con gRPC y TLS: RPC de archivos, papelera, miniaturas, validación de tokens y el kit de despliegue en su servidor.</li><li>Mantuve el contrato file-sync.proto (versiones 1.6 a 1.9) y redacté un registro de decisión de arquitectura.</li><li>Construí en el portal web las vistas de grupos, usuarios y galería, el alta de usuarios y las descargas con reanudación.</li><li>Extendí el servicio de autenticación con grupos y alta de personas (contrato WSDL).</li></ul></details>
+        <ul class="etiquetas"><li>Go</li><li>gRPC</li><li>TLS</li><li>React</li><li>Node.js</li><li>PHP SOAP</li><li>PostgreSQL</li><li>Keycloak</li></ul>
+        <p class="enlaces nota">Código privado</p>
+      </article>
+      <article class="proyecto destacado" data-categorias="infra datos">
+        
+        <p class="meta">2026 · Sistemas Distribuidos · UPB</p>
+        <h3>Speedup en un clúster físico de 5 nodos</h3>
+        <p class="subtitulo">MPI frente a OpenMP sobre una integral numérica</p>
+        <p class="resultado">Aceleración de 4,995× con 5 nodos</p>
+        <p>Integral de x·sin²(x) entre 0 y 10.000 con 2.100 millones de trapecios, repartida entre 1 y 5 computadores. Comparamos dos formas de repartir el trabajo (bloques y cíclica) y repetimos el experimento con OpenMP: el cómputo escala casi linealmente y la parte fija que separa el total del ideal es el arranque de MPI.</p>
+        
+        <details><summary>Qué hice</summary><ul class="puntos"><li>Escribí el código de las dos propuestas (reparto en bloques y cíclico) en C++ con MPI y su migración a OpenMP.</li><li>Creé los scripts de prueba y medición: preparación de nodos, línea base, verificación contra el valor exacto, calibración y benchmark de 100 corridas.</li><li>Monté el clúster con PelicanHPC: el nodo maestro arranca desde USB y los demás por red (PXE), con /home compartido por NFS.</li><li>Analicé los resultados en Python (speedup, eficiencia, Karp-Flatt y ajuste de Amdahl), generé las figuras y preparé la sustentación con la comparación MPI frente a OpenMP.</li></ul></details>
+        <ul class="etiquetas"><li>C++</li><li>Open MPI</li><li>OpenMP</li><li>PelicanHPC</li><li>NFS</li><li>Bash</li><li>Python</li><li>matplotlib</li></ul>
+        <p class="enlaces"><a href="https://github.com/esedesofiaaa/AlgoritmoIntegralSpeedup" target="_blank" rel="noopener">GitHub ↗</a></p>
+      </article>
+      <article class="proyecto destacado" data-categorias="datos web">
+        
+        <p class="meta">2025 · Datos abiertos · MinTIC</p>
+        <h3>SIMGN</h3>
+        <p class="subtitulo">Sistema de Información y Monitoreo de Gas Natural</p>
+        <p class="resultado">Publicado en la galería de usos de datos.gov.co</p>
+        <p>Solución basada en datos abiertos que procesa datasets oficiales del Ministerio de Minas y Energía, la ANH y la UPME para apoyar el monitoreo del sector y la transición energética de Colombia.</p>
+        
+        <details><summary>Qué hice</summary><ul class="puntos"><li>Contribuí al procesamiento de los datasets oficiales y a convertirlos en información accionable para la toma de decisiones.</li></ul></details>
+        <ul class="etiquetas"><li>Python</li><li>pandas</li><li>Datos abiertos</li></ul>
+        <p class="enlaces"><a href="https://herramientas.datos.gov.co/usos/simgn" target="_blank" rel="noopener">Ver en datos.gov.co ↗</a></p>
+      </article>
+      <article class="proyecto" data-categorias="web datos infra">
+        
+        <p class="meta">2025 · Proyecto Integrador 2 · UPB</p>
+        <h3>Arryn · SmartCompare AI</h3>
+        <p class="subtitulo">Comparador de precios de e-commerce con microservicios</p>
+        
+        <p>Plataforma que compara precios entre Falabella, Éxito y Alkosto: scrapers independientes, un orquestador que normaliza y deduplica los datos, y un backend en Django con arquitectura hexagonal sobre MongoDB, con chatbot de consulta.</p>
+        <p class="rol">Scrum Master</p>
+        <details><summary>Qué hice</summary><ul class="puntos"><li>Fui la Scrum Master: organicé el trabajo en sprints, repartí las tareas y di seguimiento al avance hasta la entrega.</li><li>Construí el orquestador de scrapers (ServicioEjecucion), la carga a MongoDB y su CI/CD a EC2 con Docker.</li><li>Implementé un ranking que combina precio y frescura del dato, con caché de respuestas y rate limiting.</li><li>Empaqueté el sistema con Docker Compose y lo desplegué en AWS EC2 con CI/CD en GitHub Actions.</li><li>Desplegué el frontend en S3 y CloudFront y documenté Gitflow, la arquitectura y las historias de usuario.</li></ul></details>
+        <ul class="etiquetas"><li>Python</li><li>Django</li><li>MongoDB</li><li>PostgreSQL</li><li>React</li><li>Docker</li><li>AWS</li><li>GitHub Actions</li></ul>
+        <p class="enlaces"><a href="https://github.com/ARRYN-PI2" target="_blank" rel="noopener">GitHub ↗</a></p>
+      </article>
+      <article class="proyecto" data-categorias="web">
+        
+        <p class="meta">2026 · Open Payments Hackathon · Interledger · Medellín</p>
+        <h3>La Cajita</h3>
+        <p class="subtitulo">Pagos con QR y remesas para personas con o sin cuenta bancaria</p>
+        
+        <p>Pagos con QR, reparto automático por porcentaje y remesas sobre Open Payments. Quien no tiene cuenta recibe el dinero a nombre de su cédula, recibe un aviso por SMS y retira con un PIN en un corresponsal.</p>
+        
+        <details><summary>Qué hice</summary><ul class="puntos"><li>Construí las vistas de vendedor, cliente y remitente.</li><li>Implementé el QR personalizado, la activación de pagos rápidos y ajustes del flujo de remesas.</li></ul></details>
+        <ul class="etiquetas"><li>Node.js</li><li>Express</li><li>Open Payments</li><li>Interledger</li><li>JavaScript</li></ul>
+        <p class="enlaces"><a href="https://github.com/ApollooProjects/OpenPaymentsHackathon2026Interledger-Apollo" target="_blank" rel="noopener">GitHub ↗</a></p>
+      </article>
+      <article class="proyecto" data-categorias="datos ia">
+        
+        <p class="meta">2026 · Investigación · paper en curso</p>
+        <h3>Clasificación de huellas plantares</h3>
+        <p class="subtitulo">Pipeline reproducible para orientar el diseño de plantillas</p>
+        
+        <p>Pipeline reproducible y anonimizado que toma 142 reportes baropodométricos en PDF y los agrupa por patrón funcional de apoyo, para orientar el diseño preliminar de plantillas sin hacer diagnóstico médico. Compara cinco métodos e incluye un piloto ciego con un especialista.</p>
+        
+        <details><summary>Qué hice</summary><ul class="puntos"><li>Diseñé el proceso de revisión por especialista y el paquete de revisión ciega.</li><li>Implementé un método de clustering con clase de ruido.</li><li>Redacté los hallazgos de auditoría y las limitaciones del estudio.</li></ul></details>
+        <ul class="etiquetas"><li>Python</li><li>Clustering</li><li>ruff</li><li>mypy</li><li>Docker</li></ul>
+        <p class="enlaces nota">Código privado</p>
+      </article>
+      <article class="proyecto" data-categorias="ia movil">
+        
+        <p class="meta">2026 · Proyecto Integrador III · UPB</p>
+        <h3>RoyaDestroyer</h3>
+        <p class="subtitulo">Diagnóstico de enfermedades del café con IA</p>
+        <p class="resultado">Desplegado en un VPS de la universidad</p>
+        <p>App para caficultores que diagnostica enfermedades de la hoja de café desde el celular y, en la misma app, gestiona lotes, actividades e inventario, incluso sin señal. Tres piezas: app móvil, API de negocio y un servicio de IA que clasifica seis estados de la hoja (roya temprana, roya avanzada, cercospora, phoma, minador y hoja sana) con 99,2 % de exactitud en prueba.</p>
+        
+        <details><summary>Qué hice</summary><ul class="puntos"><li>Trabajé en el módulo de IA: un clasificador multiclase en PyTorch.</li><li>Contribuí al pipeline de datos: descarga, unificación, deduplicación, validación y partición de datasets.</li><li>Participé en el servicio de inferencia en FastAPI y en su CI/CD con GitHub Actions.</li></ul></details>
+        <ul class="etiquetas"><li>React Native</li><li>Expo</li><li>NestJS</li><li>Prisma</li><li>FastAPI</li><li>PyTorch</li><li>Docker</li><li>GitHub Actions</li></ul>
+        <p class="enlaces"><a href="https://github.com/RoyaDestroyers" target="_blank" rel="noopener">GitHub ↗</a></p>
+      </article>
+      <article class="proyecto" data-categorias="infra">
+        
+        <p class="meta">2026 · Sistemas Distribuidos · UPB</p>
+        <h3>Apple Xgrid, recuperado</h3>
+        <p class="subtitulo">Clúster heterogéneo con el sistema de cómputo distribuido de Apple</p>
+        
+        <p>Montaje del Xgrid original de Apple, retirado en 2012, sobre una MacBook Pro de 2012 con OS X 10.8, con un agente Linux ejecutando tareas despachadas desde el controlador macOS. Sirvió para estudiar un grid maestro-trabajador y sus límites frente a algoritmos iterativos como k-means.</p>
+        
+        <details><summary>Qué hice</summary><ul class="puntos"><li>Monté el controlador y validé un clúster heterogéneo macOS + Linux sobre el protocolo BEEP.</li><li>Construí un cliente con PyObjC, porque OS X 10.8 ya no trae el comando xgrid, y puse a funcionar un agente Java comunitario en Linux.</li><li>Documenté la investigación, el diseño experimental, el manual de montaje y los problemas encontrados al revivir software retirado.</li></ul></details>
+        <ul class="etiquetas"><li>Xgrid</li><li>Python</li><li>PyObjC</li><li>Java</li><li>BEEP</li></ul>
+        <p class="enlaces nota">Código privado</p>
+      </article>
+      <article class="proyecto" data-categorias="seguridad">
+        
+        <p class="meta">2025 · Especialización en Seguridad Informática · UPB</p>
+        <h3>SGSI de Grupo Éxito</h3>
+        <p class="subtitulo">Evaluación de madurez según ISO 27001</p>
+        
+        <p>Ejercicio académico sobre una empresa real, con información pública: evaluación del estado actual del sistema de gestión de seguridad de la información frente a los requisitos de ISO 27001, tablero de indicadores y presentación ejecutiva para la alta gerencia.</p>
+        
+        <details><summary>Qué hice</summary><ul class="puntos"><li>Evalué en equipo la madurez (escala 0 a 5) de cada requisito de ISO 27001.</li><li>Construimos la tabla de indicadores estratégicos, tácticos y operativos con valores ideales, reales y objetivo.</li><li>Preparamos la presentación de resultados para la alta gerencia.</li></ul></details>
+        <ul class="etiquetas"><li>ISO 27001</li><li>SGSI</li><li>Gestión de riesgos</li><li>Indicadores</li></ul>
+        <p class="enlaces nota">Código privado</p>
+      </article>
+      <article class="proyecto" data-categorias="web infra">
+        
+        <p class="meta">2025 · Proyecto integrador · UPB</p>
+        <h3>Consorcio AUTO-UPB</h3>
+        <p class="subtitulo">ERP/CRM e infraestructura de red para un consorcio de autopartes</p>
+        
+        <p>Proyecto que simuló la fusión de varias empresas del sector automotriz: un ERP/CRM desarrollado entre equipos de backend y frontend, y la infraestructura de red del consorcio.</p>
+        
+        <details><summary>Qué hice</summary><ul class="puntos"><li>Coordiné el desarrollo del ERP/CRM bajo Git Flow entre los equipos de backend y frontend.</li><li>Contribuí a la red: servidores DHCP y DNS, servidor de base de datos, servicio VoIP y la documentación de la topología.</li></ul></details>
+        <ul class="etiquetas"><li>Java</li><li>HTML</li><li>Docker</li><li>DHCP</li><li>DNS</li><li>VoIP</li></ul>
+        <p class="enlaces"><a href="https://github.com/CONSORCIO-AUTO-UPB-Empresa-tipo-Partes/AutoPartes" target="_blank" rel="noopener">GitHub ↗</a></p>
+      </article>
+      <article class="proyecto" data-categorias="infra">
+        
+        <p class="meta">2026 · Sistemas Distribuidos · UPB</p>
+        <h3>Laboratorios de sistemas distribuidos</h3>
+        <p class="subtitulo">Sockets, hilos y sincronización</p>
+        
+        <p>Cajero automático cliente-servidor con un protocolo de texto propio entre Java y Python, y un servidor concurrente en Java para practicar procesos, hilos y sincronización.</p>
+        
+        <details><summary>Qué hice</summary><ul class="puntos"><li>Desarrollé el cajero (ATM) sobre sockets.</li><li>Escribí las clases del servidor Java del laboratorio de hilos y sincronización.</li></ul></details>
+        <ul class="etiquetas"><li>Java</li><li>Python</li><li>Sockets</li><li>Hilos</li></ul>
+        <p class="enlaces"><a href="https://github.com/esedesofiaaa/ATMDistribuidos" target="_blank" rel="noopener">ATM ↗</a> <a href="https://github.com/esedesofiaaa/ProcesosHilosSincronizacion" target="_blank" rel="noopener">Hilos ↗</a></p>
+      </article>
+      <article class="proyecto" data-categorias="escritorio">
+        
+        <p class="meta">2024 · Proyecto de aula · UPB</p>
+        <h3>Wellness Oasis</h3>
+        <p class="subtitulo">Gestión de citas médicas en escritorio</p>
+        
+        <p>Aplicación de escritorio en Java con módulos de pacientes, médicos, sala de espera, registro de exámenes y autorización por roles.</p>
+        
+        <details><summary>Qué hice</summary><ul class="puntos"><li>Desarrollé la aplicación en JavaFX.</li><li>Implementé desde cero mis propias estructuras de datos (lista doblemente enlazada, pila y cola) para controlar los flujos de espera y la prioridad de las citas.</li></ul></details>
+        <ul class="etiquetas"><li>Java</li><li>JavaFX</li><li>Estructuras de datos</li></ul>
+        <p class="enlaces"><a href="https://github.com/esedesofiaaa/Proyecto-de-Aula-Wellness-Oasis" target="_blank" rel="noopener">GitHub ↗</a></p>
+      </article>
+      <article class="proyecto" data-categorias="herramientas ia">
+        
+        <p class="meta">2026 · Proyecto personal</p>
+        <h3>Skills para Claude Code</h3>
+        <p class="subtitulo">Memoria de largo plazo y metodologías para agentes de código</p>
+        
+        <p>Plugins para Claude Code. vault-project da a los agentes memoria de largo plazo en Obsidian, con contexto al iniciar sesión, cierres de sesión con aprobación y un linter. metodologias aplica DDD, SDD, BDD y TDD a proyectos reales.</p>
+        
+        <details><summary>Qué hice</summary><ul class="puntos"><li>Diseñé y programé los plugins y el marketplace que los reúne.</li></ul></details>
+        <ul class="etiquetas"><li>Python</li><li>Shell</li><li>Markdown</li><li>Claude Code</li></ul>
+        <p class="enlaces"><a href="https://github.com/esedesofiaaa/vault-project" target="_blank" rel="noopener">vault-project ↗</a> <a href="https://github.com/esedesofiaaa/claude-skills" target="_blank" rel="noopener">Marketplace ↗</a></p>
+      </article>
+      <article class="proyecto" data-categorias="herramientas escritorio">
+        
+        <p class="meta">2026 · Open source</p>
+        <h3>Pliego</h3>
+        <p class="subtitulo">Contribución open source a una biblioteca documental local</p>
+        
+        <p>Biblioteca documental de escritorio que lee Markdown, PDF, DOCX y EPUB.</p>
+        
+        <details><summary>Qué hice</summary><ul class="puntos"><li>Corregí un bloqueo de la interfaz en la primera apertura.</li><li>Añadí Lato y Raleway como fuentes de lectura.</li></ul></details>
+        <ul class="etiquetas"><li>Tauri</li><li>Rust</li><li>Vite</li></ul>
+        <p class="enlaces"><a href="https://github.com/RaulLzn/pliego" target="_blank" rel="noopener">GitHub ↗</a></p>
+      </article>
+      <article class="proyecto" data-categorias="escritorio">
+        
+        <p class="meta">2023 · Proyecto académico · UPB</p>
+        <h3>UPark</h3>
+        <p class="subtitulo">Gestión de parqueaderos para la UPB Bucaramanga</p>
+        
+        <p>Software de gestión de parqueaderos con asignación de espacios en tiempo real, registro de vehículos y visitantes, y control administrativo.</p>
+        
+        
+        <ul class="etiquetas"><li>Java</li><li>MariaDB</li></ul>
+        <p class="enlaces"><a href="https://github.com/danorasys/UPark" target="_blank" rel="noopener">GitHub ↗</a></p>
+      </article>
+      </div>
+    </section>
+
+    <section id="experiencia">
+      <h2><span>02</span> Experiencia</h2>
+      
+      <article class="entrada">
+        <p class="fecha">Oct 2024 — hoy</p>
+        <div>
+          <h3>Desarrolladora de automatizaciones</h3>
+          <p class="organizacion">Limitless Evolution <span class="lugar">Remoto</span></p>
+          
+          <ul class="puntos"><li>Llevé un rol de soporte ejecutivo hacia una posición técnica de automatización, con scripts en Python y flujos en Zapier que eliminan trabajo manual recurrente.</li><li>Construí pipelines que consolidan datos de varias fuentes en reportes operativos para la toma de decisiones.</li><li>Desarrollé bots y web scrapers para extracción masiva de información.</li><li>Implementé automatización asistida por IA y basada en agentes para generación de contenido y tareas repetitivas.</li></ul>
+        </div>
+      </article>
+      <article class="entrada">
+        <p class="fecha">2024 — hoy</p>
+        <div>
+          <h3>Líder de la línea de ciberseguridad</h3>
+          <p class="organizacion">Semillero SIINFO · UPB <span class="lugar">Bucaramanga</span></p>
+          
+          <ul class="puntos"><li>Coordino las actividades e iniciativas de la línea de ciberseguridad del semillero de la Facultad de Ingeniería de Sistemas e Informática.</li><li>Organicé dos ediciones del hackathon de ciberseguridad de la facultad: la asistencia a conferencias creció 76 % (de 55 a 97 estudiantes) y la participación en competencias 65 % (de 23 a 38).</li><li>Diseñé la agenda académica, coordiné ponentes y automaticé el registro de asistentes y la generación de certificados.</li><li>Dicté clases de ciberseguridad a estudiantes de la facultad y capacité a compañeros del semillero.</li><li>Fui panelista del conversatorio «Mujeres en Ciberseguridad» en la Hackathon 2024.</li></ul>
+        </div>
+      </article>
+    </section>
+
+    <section id="logros">
+      <h2><span>03</span> Logros e investigación</h2>
+      
+      <article class="entrada">
+        <p class="fecha">Jun 2026</p>
+        <div>
+          <h3>Ganadora del reto Voxel51 – FiftyOne</h3>
+          <p class="organizacion">Data Agents: Visual Agents Hackathon · Voxel51 y Campuslands </p>
+          <p>Con el equipo Apollo, por el agente de visión Apollo y su plugin de triage visual para FiftyOne.</p>
+          
+        </div>
+      </article>
+      <article class="entrada">
+        <p class="fecha">29 oct 2026</p>
+        <div>
+          <h3>Primera autora y ponente en INNGENIATE-C 2026</h3>
+          <p class="organizacion">Universidad Autónoma de Bucaramanga (UNAB) </p>
+          <p>«Diseño iterativo de un entorno formativo gamificado basado en retos para la enseñanza práctica de la ciberseguridad». Con Investigación Basada en Diseño reconstruimos tres ciclos (2023–2026) del entorno de retos CTF del semillero SIINFO a partir de bitácoras, veinte escenarios documentados y una encuesta a 30 integrantes: la competencia autopercibida pasó de 1,88 a 3,01 sobre 5 y el 93 % recomendaría el semillero.</p>
+          
+        </div>
+      </article>
+      <article class="entrada">
+        <p class="fecha">Mar — Oct 2026</p>
+        <div>
+          <h3>Ponencia MPABRG-C: de la fase interna al encuentro nacional</h3>
+          <p class="organizacion">Semilleros de investigación · RedCOLSI </p>
+          <p>«Método Pedagógico Híbrido Basado en Aprendizaje Basado en Retos y Gamificación para el Desarrollo de Competencias Prácticas en Ciberseguridad». Combina retos tipo CTF en HackTheBox y TryHackMe con puntos, insignias y rankings para cerrar la brecha entre teoría y práctica.</p>
+          <ul class="puntos"><li>Mar 2026 · VIII EISIM, encuentro interno de semilleros UPB: 76 puntos, pasa a la fase departamental.</li><li>Jun 2026 · XXI Encuentro Departamental RedCOLSI, Nodo Santander: ponente; 95 puntos, seleccionada para el encuentro nacional.</li><li>Oct 2026 · ENISI 2026, Encuentro Nacional e Internacional de Semilleros RedCOLSI, Montería: ponente.</li></ul>
+        </div>
+      </article>
+      <article class="entrada">
+        <p class="fecha">2025</p>
+        <div>
+          <h3>Concursante en la Maratón de Programación</h3>
+          <p class="organizacion">ICPC Colombia </p>
+          
+          
+        </div>
+      </article>
+    </section>
+
+    <section id="liderazgo">
+      <h2><span>04</span> Liderazgo y voluntariado</h2>
+      <p class="seccion-intro">Comunidad, gestión de equipos y comunicación, fuera de mi trabajo técnico.</p>
+      
+      <article class="entrada">
+        <p class="fecha">Dic 2026 — hoy</p>
+        <div>
+          <h3>WomenCISO Ambassador · primera cohorte</h3>
+          <p class="organizacion">Fundación WomenCISO y MenCISO IAP </p>
+          
+          <ul class="puntos"><li>Fui seleccionada para la primera generación de embajadoras de WomenCISO, un programa internacional de liderazgo que impulsa el talento, la tecnología y la seguridad digital.</li><li>Participé en «Pilots of the Frontier», el primer encuentro de la cohorte.</li></ul>
+        </div>
+      </article>
+      <article class="entrada">
+        <p class="fecha">2023 — hoy</p>
+        <div>
+          <h3>Cofundadora</h3>
+          <p class="organizacion"><a href="https://chillandchat.net" target="_blank" rel="noopener">Chill &amp; Chat y Chill Tech</a> </p>
+          
+          <ul class="puntos"><li>Cofundé dos iniciativas de comunidad para aprender idiomas y crecer profesionalmente; hemos organizado más de 32 eventos desde 2023, con espacios de networking en TEDx Bucaramanga 2025 y Global Game Jam 2025.</li><li>Creé Chill Tech (2024) para que profesionales de tecnología fortalezcan habilidades blandas y amplíen su red practicando inglés en contextos profesionales.</li></ul>
+        </div>
+      </article>
+      <article class="entrada">
+        <p class="fecha">Dic 2024 — Mar 2025</p>
+        <div>
+          <h3>Comité organizador y presentadora</h3>
+          <p class="organizacion">IWD 2025 «Refining the Possible» · Women Techmakers Bucaramanga </p>
+          
+          <ul class="puntos"><li>Coordiné espacios de networking, alianzas con universidades y contenido audiovisual para redes del evento del Día Internacional de la Mujer.</li><li>Fui una de las tres presentadoras de la conferencia, en vivo ante un público amplio.</li></ul>
+        </div>
+      </article>
+      <article class="entrada">
+        <p class="fecha">Jun 2021 — Jun 2023</p>
+        <div>
+          <h3>VP de Global Exchanges · Customer Experience y Community Manager</h3>
+          <p class="organizacion">AIESEC Colombia y Panamá </p>
+          
+          <ul class="puntos"><li>Como VP de Global Exchanges lideré un equipo que colocó a cerca de 9 estudiantes en pasantías internacionales; el área fue reconocida como Best Area entre 20 en el cierre nacional de 2021.</li><li>Acompañé a los pasantes con seminarios de inducción, encuestas mensuales y gestión de renovaciones, extensiones e incidencias.</li><li>Planeé y ejecuté el contenido de redes de las cuentas nacionales.</li></ul>
+        </div>
+      </article>
+    </section>
+
+    <section id="formacion">
+      <h2><span>05</span> Formación</h2>
+      
+      <article class="entrada">
+        <p class="fecha">2023 — hoy</p>
+        <div>
+          <h3>Ingeniería de Sistemas e Informática</h3>
+          <p class="organizacion">Universidad Pontificia Bolivariana (UPB) <span class="lugar">Bucaramanga</span></p>
+          
+          
+        </div>
+      </article>
+      <article class="entrada">
+        <p class="fecha">Sep 2025 — hoy</p>
+        <div>
+          <h3>Ciclo de integración · Especialización en Seguridad Informática</h3>
+          <p class="organizacion">Universidad Pontificia Bolivariana (UPB) </p>
+          
+          
+        </div>
+      </article>
+    </section>
+
+    <section id="certificaciones">
+      <h2><span>06</span> Certificaciones y badges</h2>
+      <p class="seccion-intro">Certificaciones, badges y constancias de cursos, conferencias y competencias.</p>
+      <div class="certs">
+      <article class="cert">
+        <div class="sello" aria-hidden="true">I</div>
+        <div>
+          <p class="meta">Credencial · Dic 2026</p>
+          <h3>Open Payments Hackathon 2026 · Participant</h3>
+          <p class="organizacion">Interledger Foundation</p>
+          
+        </div>
+      </article>
+      <article class="cert">
+        <div class="sello" aria-hidden="true">A</div>
+        <div>
+          <p class="meta">Badge · Oct 2025</p>
+          <h3>AWS Academy Graduate — Cloud Foundations</h3>
+          <p class="organizacion">Amazon Web Services</p>
+          
+        </div>
+      </article>
+      <article class="cert">
+        <div class="sello" aria-hidden="true">A</div>
+        <div>
+          <p class="meta">Badge</p>
+          <h3>AWS Academy Graduate — Cloud Security Foundations</h3>
+          <p class="organizacion">Amazon Web Services</p>
+          
+        </div>
+      </article>
+      <article class="cert">
+        <div class="sello" aria-hidden="true">D</div>
+        <div>
+          <p class="meta">Asistencia · Sep 2025</p>
+          <h3>DragonJAR Security Conference 2025</h3>
+          <p class="organizacion">DragonJAR Seguridad Informática</p>
+          
+        </div>
+      </article>
+      <article class="cert">
+        <div class="sello" aria-hidden="true">G</div>
+        <div>
+          <p class="meta">Certificado · Oct 2024</p>
+          <h3>Cloud Computing Foundations Certificate</h3>
+          <p class="organizacion">Google</p>
+          
+        </div>
+      </article>
+      <article class="cert">
+        <div class="sello" aria-hidden="true">P</div>
+        <div>
+          <p class="meta">Asistencia · 2025</p>
+          <h3>PlatziConf 2025</h3>
+          <p class="organizacion">Platzi</p>
+          
+        </div>
+      </article></div>
+    </section>
+
+    <section id="habilidades">
+      <h2><span>07</span> Habilidades</h2>
+      <div class="habilidades"><div class="grupo"><h3>Lenguajes</h3><ul class="etiquetas"><li>Python</li><li>Java</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li><li>Bash</li><li>HTML</li><li>CSS</li></ul></div><div class="grupo"><h3>Desarrollo</h3><ul class="etiquetas"><li>React</li><li>Next.js</li><li>Node.js</li><li>FastAPI</li><li>Django</li><li>APIs REST</li><li>Microservicios</li><li>Arquitectura hexagonal</li><li>Flutter</li><li>gRPC</li><li>Express</li></ul></div><div class="grupo"><h3>Datos</h3><ul class="etiquetas"><li>PostgreSQL</li><li>MongoDB</li><li>Redis</li><li>pandas</li><li>NumPy</li><li>ETL</li><li>Web scraping</li><li>Datos abiertos</li><li>MySQL</li><li>Modelado de datos</li></ul></div><div class="grupo"><h3>IA aplicada</h3><ul class="etiquetas"><li>LLM</li><li>Sistemas multiagente</li><li>RAG</li><li>PyTorch</li><li>FiftyOne</li><li>Whisper</li></ul></div><div class="grupo"><h3>Sistemas</h3><ul class="etiquetas"><li>Sockets</li><li>Hilos y sincronización</li><li>Sistemas distribuidos</li><li>JavaFX</li><li>Tauri</li></ul></div><div class="grupo"><h3>Nube y CI/CD</h3><ul class="etiquetas"><li>AWS</li><li>Google Cloud</li><li>Docker</li><li>GitHub Actions</li><li>Linux</li></ul></div><div class="grupo"><h3>Automatización</h3><ul class="etiquetas"><li>Zapier</li><li>n8n</li><li>Celery</li><li>Bots</li><li>APIs de Notion, Drive y Discord</li></ul></div><div class="grupo"><h3>Ciberseguridad</h3><ul class="etiquetas"><li>Pentesting en CTF</li><li>HackTheBox</li><li>TryHackMe</li><li>nmap</li><li>hashcat</li><li>OWASP ZAP</li><li>Criptografía aplicada</li><li>ISO 27001</li><li>Seguridad en la nube</li></ul></div><div class="grupo"><h3>Pruebas y calidad</h3><ul class="etiquetas"><li>pytest</li><li>Jest</li><li>Vitest</li><li>ruff</li><li>mypy</li><li>ESLint</li></ul></div><div class="grupo"><h3>Redes</h3><ul class="etiquetas"><li>Cisco Packet Tracer</li><li>VLANs</li><li>OSPF</li><li>EIGRP</li><li>RIP</li><li>IPv6</li><li>DHCP y DNS</li><li>VoIP</li></ul></div><div class="grupo"><h3>Idiomas y métodos</h3><ul class="etiquetas"><li>Español nativo</li><li>Inglés B2</li><li>Scrum</li><li>Git Flow</li></ul></div></div>
+    </section>
+
+    <section id="contacto" class="contacto">
+      <h2><span>08</span> Contacto</h2>
+      <p class="intro">Si quieres hablar de un proyecto, una práctica o una colaboración, escríbeme por LinkedIn o revisa mi trabajo en GitHub.</p>
+      <p class="acciones"><a href="https://www.linkedin.com/in/sofia-santis-silva/" class="boton primario" target="_blank" rel="noopener">LinkedIn</a> <a href="https://github.com/esedesofiaaa" class="boton" target="_blank" rel="noopener">GitHub</a> <a class="boton" href="assets/cv.sofia.github.io.pdf" download>Descargar CV</a></p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Sofía Santis Silva · Actualizado: diciembre de 2026</p>
+  </footer>
+  <script src="assets/main.js" defer></script>
+</body>
+</html>

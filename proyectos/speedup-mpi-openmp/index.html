@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speedup en un clúster físico de 5 nodos — Sofía Santis Silva</title>
+  <meta name="description" content="MPI frente a OpenMP sobre una integral numérica">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="barra">
+    <a class="marca" href="../../">SS</a>
+    <button type="button" class="menu-boton" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" aria-label="Secciones"><ul><li><a href="../../#proyectos">Proyectos</a></li><li><a href="../../#experiencia">Experiencia</a></li><li><a href="../../#logros">Logros</a></li><li><a href="../../#liderazgo">Liderazgo</a></li><li><a href="../../#formacion">Formación</a></li><li><a href="../../#certificaciones">Certificaciones</a></li><li><a href="../../#habilidades">Habilidades</a></li><li><a href="../../#contacto">Contacto</a></li></ul></nav>
+  </header>
+
+  <main id="contenido" class="detalle">
+    <p class="volver"><a href="../../#proyectos">← Volver a proyectos</a></p>
+    <header class="cabecera">
+      <p class="eyebrow">Distribuidos e infraestructura · 2026</p>
+      <h1>Speedup en un clúster físico de 5 nodos</h1>
+      <p class="titulo">MPI frente a OpenMP sobre una integral numérica</p>
+      <p class="resultado">Aceleración de 4,995× con 5 nodos</p>
+      <p class="intro">Integral de x·sin²(x) entre 0 y 10.000 con 2.100 millones de trapecios, repartida entre 1 y 5 computadores. Comparamos dos formas de repartir el trabajo (bloques y cíclica) y repetimos el experimento con OpenMP: el cómputo escala casi linealmente y la parte fija que separa el total del ideal es el arranque de MPI.</p>
+    </header>
+    <div class="resumen"><dl class="ficha"><dt>Año</dt><dd>2026</dd><dt>Contexto</dt><dd>Sistemas Distribuidos · UPB</dd><dt>Enlaces</dt><dd><a href="https://github.com/esedesofiaaa/AlgoritmoIntegralSpeedup" target="_blank" rel="noopener">GitHub ↗</a></dd></dl><div class="stack"><p class="meta">Stack</p><ul class="etiquetas"><li>C++</li><li>Open MPI</li><li>OpenMP</li><li>PelicanHPC</li><li>NFS</li><li>Bash</li><li>Python</li><li>matplotlib</li></ul></div></div>
+    
+    
+    
+    
+    <section class="bloque"><h2>Qué hice</h2><ul class="puntos"><li>Escribí el código de las dos propuestas (reparto en bloques y cíclico) en C++ con MPI y su migración a OpenMP.</li><li>Creé los scripts de prueba y medición: preparación de nodos, línea base, verificación contra el valor exacto, calibración y benchmark de 100 corridas.</li><li>Monté el clúster con PelicanHPC: el nodo maestro arranca desde USB y los demás por red (PXE), con /home compartido por NFS.</li><li>Analicé los resultados en Python (speedup, eficiencia, Karp-Flatt y ajuste de Amdahl), generé las figuras y preparé la sustentación con la comparación MPI frente a OpenMP.</li></ul></section>
+    
+    
+    
+    
+    
+    <nav class="siguiente" aria-label="Más">
+      <a href="../upb-cientifica/"><span>← Anterior</span>UPB-Científica</a>
+      <a href="../simgn/"><span>Siguiente proyecto →</span>SIMGN</a>
+    </nav>
+  </main>
+
+  <footer class="pie">
+    <p>Sofía Santis Silva · Actualizado: diciembre de 2026</p>
+  </footer>
+  <dialog class="visor" aria-label="Foto ampliada">
+    <button type="button" class="cerrar" aria-label="Cerrar">✕</button>
+    <img alt="">
+    <p class="pie-visor"></p>
+  </dialog>
+  <script src="../../assets/main.js" defer></script>
+</body>
+</html>

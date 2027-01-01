@@ -300,3 +300,5 @@ details summary {
   .proyecto { padding: 18px; }
   .boton { flex: 1 1 auto; justify-content: center; }
 }
+.resumen.una { grid-template-columns: minmax(0, 1fr); }
+.entrada .galeria { margin-top: 12px; max-width: 520px; }
